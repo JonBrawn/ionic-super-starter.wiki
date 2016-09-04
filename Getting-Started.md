@@ -11,12 +11,12 @@
 
 # change names:
 
-bower.json -> name
-package.json -> name
-ionic.config.json -> name
-config.xml -> <name>
+    bower.json -> name
+    package.json -> name
+    ionic.config.json -> name
+    config.xml -> <name>
 
 # description
 
-package.json -> description
-config.xml -> <description>
+    package.json -> description
+    config.xml -> <description>
